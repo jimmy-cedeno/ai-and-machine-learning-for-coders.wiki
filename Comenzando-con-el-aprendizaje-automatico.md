@@ -1,11 +1,12 @@
 El aprendizaje automático es un paradigma donde tienes datos, etiquetas, y deseas descubrir las reglas que relacionan ambos. El escenario más simple para mostrar esto en código es el siguiente:
 
-`X = –1, 0, 1, 2, 3, 4  
-Y = –3, –1, 1, 3, 5, 7
-`
+`X = –1, 0, 1, 2, 3, 4`
+
+`Y = –3, –1, 1, 3, 5, 7`
 
 
-Hay una relación entre los valores X e Y: Y = 2X – 1
+
+Hay una relación entre los valores `X e Y: Y = 2X – 1`
 
 Vamos a ver un ejemplo de código TensorFlow que le permite a una red neuronal aprender esta relación:
 
